@@ -1,0 +1,475 @@
+[
+  {
+    "id": "EX-01",
+    "name": "Goblet squat",
+    "category": "legs",
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "contraindications": [
+      "knee"
+    ],
+    "duration_minutes": 8,
+    "description": "Hold a dumbbell at the chest and squat to comfortable depth."
+  },
+  {
+    "id": "EX-02",
+    "name": "Romanian deadlift",
+    "category": "posterior chain",
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "contraindications": [
+      "lower back"
+    ],
+    "duration_minutes": 8,
+    "description": "Hinge at the hips with dumbbells, keeping the back flat."
+  },
+  {
+    "id": "EX-03",
+    "name": "Push-up",
+    "category": "chest",
+    "equipment": "bodyweight",
+    "difficulty": "beginner",
+    "contraindications": [
+      "shoulder"
+    ],
+    "duration_minutes": 5,
+    "description": "Standard push-up from the floor or an elevated surface."
+  },
+  {
+    "id": "EX-04",
+    "name": "Dumbbell bench press",
+    "category": "chest",
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "contraindications": [
+      "shoulder"
+    ],
+    "duration_minutes": 8,
+    "description": "Press dumbbells from a bench or the floor."
+  },
+  {
+    "id": "EX-05",
+    "name": "Band row",
+    "category": "back",
+    "equipment": "band",
+    "difficulty": "beginner",
+    "contraindications": [],
+    "duration_minutes": 6,
+    "description": "Pull a resistance band to the torso while seated or standing."
+  },
+  {
+    "id": "EX-06",
+    "name": "Plank",
+    "category": "core",
+    "equipment": "bodyweight",
+    "difficulty": "beginner",
+    "contraindications": [
+      "lower back"
+    ],
+    "duration_minutes": 5,
+    "description": "Hold a straight-body plank position."
+  },
+  {
+    "id": "EX-07",
+    "name": "Glute bridge",
+    "category": "glutes",
+    "equipment": "bodyweight",
+    "difficulty": "beginner",
+    "contraindications": [],
+    "duration_minutes": 6,
+    "description": "Lift the hips from a lying position, squeezing the glutes."
+  },
+  {
+    "id": "EX-08",
+    "name": "Walking lunge",
+    "category": "legs",
+    "equipment": "bodyweight",
+    "difficulty": "intermediate",
+    "contraindications": [
+      "knee"
+    ],
+    "duration_minutes": 8,
+    "description": "Step forward into a lunge and walk across the room."
+  },
+  {
+    "id": "EX-09",
+    "name": "Bird dog",
+    "category": "core",
+    "equipment": "bodyweight",
+    "difficulty": "beginner",
+    "contraindications": [],
+    "duration_minutes": 5,
+    "description": "Extend opposite arm and leg from all fours, keeping the torso still."
+  },
+  {
+    "id": "EX-10",
+    "name": "Dead bug",
+    "category": "core",
+    "equipment": "bodyweight",
+    "difficulty": "beginner",
+    "contraindications": [],
+    "duration_minutes": 5,
+    "description": "Lower opposite arm and leg from a lying position with a braced core."
+  },
+  {
+    "id": "EX-11",
+    "name": "Dumbbell shoulder press",
+    "category": "shoulders",
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "contraindications": [
+      "shoulder"
+    ],
+    "duration_minutes": 8,
+    "description": "Press dumbbells overhead from shoulder height."
+  },
+  {
+    "id": "EX-12",
+    "name": "Lateral raise",
+    "category": "shoulders",
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "contraindications": [
+      "shoulder"
+    ],
+    "duration_minutes": 5,
+    "description": "Raise dumbbells out to the sides to shoulder height."
+  },
+  {
+    "id": "EX-13",
+    "name": "Barbell back squat",
+    "category": "legs",
+    "equipment": "barbell",
+    "difficulty": "advanced",
+    "contraindications": [
+      "knee",
+      "lower back"
+    ],
+    "duration_minutes": 10,
+    "description": "Squat with a barbell across the upper back."
+  },
+  {
+    "id": "EX-14",
+    "name": "Barbell deadlift",
+    "category": "posterior chain",
+    "equipment": "barbell",
+    "difficulty": "advanced",
+    "contraindications": [
+      "lower back"
+    ],
+    "duration_minutes": 10,
+    "description": "Lift a barbell from the floor with a flat back."
+  },
+  {
+    "id": "EX-15",
+    "name": "Barbell bench press",
+    "category": "chest",
+    "equipment": "barbell",
+    "difficulty": "advanced",
+    "contraindications": [
+      "shoulder"
+    ],
+    "duration_minutes": 10,
+    "description": "Press a barbell from a bench."
+  },
+  {
+    "id": "EX-16",
+    "name": "Pull-up",
+    "category": "back",
+    "equipment": "bodyweight",
+    "difficulty": "advanced",
+    "contraindications": [
+      "shoulder"
+    ],
+    "duration_minutes": 6,
+    "description": "Pull the body up to a bar from a dead hang."
+  },
+  {
+    "id": "EX-17",
+    "name": "Lat pulldown",
+    "category": "back",
+    "equipment": "machine",
+    "difficulty": "intermediate",
+    "contraindications": [
+      "shoulder"
+    ],
+    "duration_minutes": 8,
+    "description": "Pull a bar down to the chest on a cable machine."
+  },
+  {
+    "id": "EX-18",
+    "name": "Leg press",
+    "category": "legs",
+    "equipment": "machine",
+    "difficulty": "intermediate",
+    "contraindications": [
+      "knee"
+    ],
+    "duration_minutes": 8,
+    "description": "Press a weighted platform with the legs."
+  },
+  {
+    "id": "EX-19",
+    "name": "Step-up",
+    "category": "legs",
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "contraindications": [
+      "knee"
+    ],
+    "duration_minutes": 6,
+    "description": "Step onto a low box or bench, alternating legs."
+  },
+  {
+    "id": "EX-20",
+    "name": "Band hip hinge",
+    "category": "posterior chain",
+    "equipment": "band",
+    "difficulty": "beginner",
+    "contraindications": [
+      "lower back"
+    ],
+    "duration_minutes": 6,
+    "description": "Hinge at the hips against band resistance."
+  },
+  {
+    "id": "EX-21",
+    "name": "Interval run",
+    "category": "cardio",
+    "equipment": "none",
+    "difficulty": "intermediate",
+    "contraindications": [
+      "knee"
+    ],
+    "duration_minutes": 20,
+    "description": "Alternate short faster running efforts with easy jogging."
+  },
+  {
+    "id": "EX-22",
+    "name": "Easy run",
+    "category": "cardio",
+    "equipment": "none",
+    "difficulty": "beginner",
+    "contraindications": [],
+    "duration_minutes": 20,
+    "description": "Comfortable conversational-pace run."
+  },
+  {
+    "id": "EX-23",
+    "name": "Tempo run",
+    "category": "cardio",
+    "equipment": "none",
+    "difficulty": "intermediate",
+    "contraindications": [],
+    "duration_minutes": 20,
+    "description": "Sustained comfortably-hard running pace."
+  },
+  {
+    "id": "EX-24",
+    "name": "Long slow run",
+    "category": "cardio",
+    "equipment": "none",
+    "difficulty": "intermediate",
+    "contraindications": [],
+    "duration_minutes": 40,
+    "description": "Long run at an easy pace to build endurance."
+  },
+  {
+    "id": "EX-25",
+    "name": "Cycling",
+    "category": "cardio",
+    "equipment": "bike",
+    "difficulty": "beginner",
+    "contraindications": [
+      "knee"
+    ],
+    "duration_minutes": 20,
+    "description": "Steady cycling at a moderate effort."
+  },
+  {
+    "id": "EX-26",
+    "name": "Rowing",
+    "category": "cardio",
+    "equipment": "machine",
+    "difficulty": "intermediate",
+    "contraindications": [
+      "lower back"
+    ],
+    "duration_minutes": 15,
+    "description": "Rowing machine intervals or steady rowing."
+  },
+  {
+    "id": "EX-27",
+    "name": "Jump rope",
+    "category": "cardio",
+    "equipment": "rope",
+    "difficulty": "intermediate",
+    "contraindications": [
+      "knee"
+    ],
+    "duration_minutes": 10,
+    "description": "Skipping rope in short intervals."
+  },
+  {
+    "id": "EX-28",
+    "name": "Cat-cow stretch",
+    "category": "mobility",
+    "equipment": "bodyweight",
+    "difficulty": "beginner",
+    "contraindications": [],
+    "duration_minutes": 5,
+    "description": "Alternate arching and rounding the spine on all fours."
+  },
+  {
+    "id": "EX-29",
+    "name": "Hip flexor stretch",
+    "category": "mobility",
+    "equipment": "bodyweight",
+    "difficulty": "beginner",
+    "contraindications": [],
+    "duration_minutes": 5,
+    "description": "Kneeling stretch for the front of the hip."
+  },
+  {
+    "id": "EX-30",
+    "name": "Thoracic rotation",
+    "category": "mobility",
+    "equipment": "bodyweight",
+    "difficulty": "beginner",
+    "contraindications": [],
+    "duration_minutes": 5,
+    "description": "Seated or side-lying upper-back rotation."
+  },
+  {
+    "id": "EX-31",
+    "name": "Hamstring stretch",
+    "category": "mobility",
+    "equipment": "bodyweight",
+    "difficulty": "beginner",
+    "contraindications": [],
+    "duration_minutes": 5,
+    "description": "Gentle seated or standing hamstring stretch."
+  },
+  {
+    "id": "EX-32",
+    "name": "Shoulder mobility circuit",
+    "category": "mobility",
+    "equipment": "band",
+    "difficulty": "beginner",
+    "contraindications": [
+      "shoulder"
+    ],
+    "duration_minutes": 6,
+    "description": "Band pull-aparts and arm circles for shoulder range of motion."
+  },
+  {
+    "id": "EX-33",
+    "name": "Side plank",
+    "category": "core",
+    "equipment": "bodyweight",
+    "difficulty": "intermediate",
+    "contraindications": [
+      "lower back"
+    ],
+    "duration_minutes": 5,
+    "description": "Hold a side plank on one forearm."
+  },
+  {
+    "id": "EX-34",
+    "name": "Pallof press",
+    "category": "core",
+    "equipment": "band",
+    "difficulty": "intermediate",
+    "contraindications": [],
+    "duration_minutes": 6,
+    "description": "Press a band straight out from the chest against rotation."
+  },
+  {
+    "id": "EX-35",
+    "name": "Farmer's carry",
+    "category": "full body",
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "contraindications": [
+      "lower back"
+    ],
+    "duration_minutes": 6,
+    "description": "Walk while carrying a dumbbell in each hand."
+  },
+  {
+    "id": "EX-36",
+    "name": "Kettlebell swing",
+    "category": "posterior chain",
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "contraindications": [
+      "lower back"
+    ],
+    "duration_minutes": 8,
+    "description": "Hip-hinge swing of a kettlebell to chest height."
+  },
+  {
+    "id": "EX-37",
+    "name": "Box squat",
+    "category": "legs",
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "contraindications": [
+      "knee"
+    ],
+    "duration_minutes": 8,
+    "description": "Squat to a box with a barbell, pausing briefly."
+  },
+  {
+    "id": "EX-38",
+    "name": "Incline dumbbell press",
+    "category": "chest",
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "contraindications": [
+      "shoulder"
+    ],
+    "duration_minutes": 8,
+    "description": "Press dumbbells on an incline bench."
+  },
+  {
+    "id": "EX-39",
+    "name": "Seated row",
+    "category": "back",
+    "equipment": "machine",
+    "difficulty": "beginner",
+    "contraindications": [],
+    "duration_minutes": 6,
+    "description": "Seated cable row to the torso."
+  },
+  {
+    "id": "EX-40",
+    "name": "Calf raise",
+    "category": "legs",
+    "equipment": "bodyweight",
+    "difficulty": "beginner",
+    "contraindications": [],
+    "duration_minutes": 5,
+    "description": "Rise onto the toes, slowly lowering back down."
+  },
+  {
+    "id": "EX-41",
+    "name": "Brisk walk",
+    "category": "cardio",
+    "equipment": "none",
+    "difficulty": "beginner",
+    "contraindications": [],
+    "duration_minutes": 20,
+    "description": "Brisk walking at a pace that raises breathing slightly."
+  },
+  {
+    "id": "EX-42",
+    "name": "Swimming",
+    "category": "cardio",
+    "equipment": "pool",
+    "difficulty": "intermediate",
+    "contraindications": [],
+    "duration_minutes": 30,
+    "description": "Easy laps at a comfortable pace."
+  }
+]

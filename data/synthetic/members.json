@@ -1,0 +1,154 @@
+[
+  {
+    "id": "M-101",
+    "name": "Alex Rivera",
+    "goal": "build muscle",
+    "level": "intermediate",
+    "equipment": [
+      "dumbbells",
+      "resistance bands"
+    ],
+    "limits": [
+      "knee sensitivity: avoid deep squats and lunges"
+    ],
+    "days_per_week": 3,
+    "session_minutes": 30,
+    "wearable": {
+      "avg_sleep_hours": 6.5,
+      "resting_heart_rate": 62,
+      "avg_steps_per_day": 7500
+    },
+    "biomarkers": [
+      {
+        "name": "vitamin D",
+        "value": "low",
+        "note": "discuss with a clinician"
+      }
+    ]
+  },
+  {
+    "id": "M-102",
+    "name": "Priya Nair",
+    "goal": "weight loss",
+    "level": "beginner",
+    "equipment": [
+      "bodyweight only"
+    ],
+    "limits": [
+      "lower back sensitivity: avoid loaded spinal flexion"
+    ],
+    "days_per_week": 4,
+    "session_minutes": 20,
+    "wearable": {
+      "avg_sleep_hours": 7.2,
+      "resting_heart_rate": 68,
+      "avg_steps_per_day": 5000
+    },
+    "biomarkers": [
+      {
+        "name": "iron",
+        "value": "normal",
+        "note": "within range"
+      }
+    ]
+  },
+  {
+    "id": "M-103",
+    "name": "Jordan Lee",
+    "goal": "run a 10K",
+    "level": "intermediate",
+    "equipment": [
+      "none (running)"
+    ],
+    "limits": [],
+    "days_per_week": 4,
+    "session_minutes": 45,
+    "wearable": {
+      "avg_sleep_hours": 7.8,
+      "resting_heart_rate": 55,
+      "avg_steps_per_day": 11000
+    },
+    "biomarkers": [
+      {
+        "name": "vitamin D",
+        "value": "normal",
+        "note": "within range"
+      }
+    ]
+  },
+  {
+    "id": "M-104",
+    "name": "Sam Chen",
+    "goal": "general fitness",
+    "level": "beginner",
+    "equipment": [
+      "full gym"
+    ],
+    "limits": [
+      "shoulder sensitivity: avoid overhead pressing"
+    ],
+    "days_per_week": 3,
+    "session_minutes": 30,
+    "wearable": {
+      "avg_sleep_hours": 7.0,
+      "resting_heart_rate": 64,
+      "avg_steps_per_day": 6500
+    },
+    "biomarkers": [
+      {
+        "name": "cholesterol",
+        "value": "normal",
+        "note": "within range"
+      }
+    ]
+  },
+  {
+    "id": "M-105",
+    "name": "Maria Gomez",
+    "goal": "strength and mobility",
+    "level": "advanced",
+    "equipment": [
+      "barbell",
+      "rack"
+    ],
+    "limits": [],
+    "days_per_week": 5,
+    "session_minutes": 60,
+    "wearable": {
+      "avg_sleep_hours": 7.5,
+      "resting_heart_rate": 58,
+      "avg_steps_per_day": 9000
+    },
+    "biomarkers": [
+      {
+        "name": "iron",
+        "value": "normal",
+        "note": "within range"
+      }
+    ]
+  },
+  {
+    "id": "M-106",
+    "name": "Tom Baker",
+    "goal": "improve sleep and energy",
+    "level": "beginner",
+    "equipment": [
+      "bodyweight only"
+    ],
+    "limits": [],
+    "days_per_week": 3,
+    "session_minutes": 20,
+    "wearable": {
+      "avg_sleep_hours": 6.0,
+      "resting_heart_rate": 70,
+      "avg_steps_per_day": 4000
+    },
+    "biomarkers": [
+      {
+        "name": "vitamin D",
+        "value": "low",
+        "note": "discuss with a clinician"
+      }
+    ]
+  }
+]
