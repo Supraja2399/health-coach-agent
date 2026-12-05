@@ -1,11 +1,4 @@
-# Health Coach Agent — SIMULATION (Future Applied AI Engineer proof build)
-
-> **This is a SIMULATION, not a Future product and not Future experience.**
-> Built as a proof project for an application to Future's Applied AI Engineer
-> role (Remote US, verified live Nov 27, 2026:
-> https://job-boards.greenhouse.io/future/jobs/4745515005). All members,
-> workouts, wearable summaries, and biomarkers are fictional and synthetic.
-> No real data, no real members, no API keys, no network calls, $0 cost.
+# Health Coach Agent — SIMULATION
 
 ## What it is
 
@@ -14,6 +7,15 @@ wearable summaries, biomarkers) into personalized workout guidance that a
 human coach acts on. A human is always in the loop: every plan submission and
 every clinical-leaning guidance output returns `PENDING_APPROVAL`, is
 audit-logged, and is never auto-executed or auto-sent to a member.
+
+## Background
+
+> **This is a SIMULATION, not a Future product and not Future experience.**
+> Built as a proof project for an application to Future's Applied AI Engineer
+> role (Remote US, verified live Nov 27, 2026:
+> https://job-boards.greenhouse.io/future/jobs/4745515005). All members,
+> workouts, wearable summaries, and biomarkers are fictional and synthetic.
+> No real data, no real members, no API keys, no network calls, $0 cost.
 
 ## What is simulated vs what is real
 
